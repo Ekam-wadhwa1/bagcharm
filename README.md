@@ -31,13 +31,13 @@ well i havent made it but in short these are the steps i would follow to make it
 6. now just upload your code and youre ready to clip it on your bag
 
 ## libraries
-adafruit GFX- [GFX](https://www.arduinolibraries.info/libraries/adafruit-gfx-library)
-adafruit NEOPIXEL- [NEOPIXEL](https://www.arduinolibraries.info/libraries/adafruit-neo-pixel)
-adafruit SSD1306- [SSD1306](https://www.arduinolibraries.info/libraries/adafruit-ssd1306)
+- adafruit GFX- [GFX](https://www.arduinolibraries.info/libraries/adafruit-gfx-library)
+- adafruit NEOPIXEL- [NEOPIXEL](https://www.arduinolibraries.info/libraries/adafruit-neo-pixel)
+- adafruit SSD1306- [SSD1306](https://www.arduinolibraries.info/libraries/adafruit-ssd1306)
 
 ## demo
 go ahead test it out:
-[DEMO](https://wokwi.com/projects/484295501874397185)
+- [DEMO](https://wokwi.com/projects/484295501874397185)
 
 ## DISCLOSURE
 no ai was used in the making of this project everything was done by me and ai was only used for idea shaping and helping me answer my quetions
