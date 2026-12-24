@@ -690,6 +690,12 @@
           "label": "Sim.Type",
           "name": "Sim.Type",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -740,7 +746,7 @@
         "uuid": "ba5cb0b8-a07a-4599-90ec-7646672fd278"
       }
     ],
-    "used_designators": "U1,R1-16,BZ1,J1,#PWR1-8,BT1,D1-24,SW1-2",
+    "used_designators": "U1,J1,BZ1,R1-16,D1-24,BT1,#PWR1-8,SW1-2,button1,buzzer1,ARC REACTOR1,NOX1,SOURCE1",
     "variants": []
   },
   "sheets": [
